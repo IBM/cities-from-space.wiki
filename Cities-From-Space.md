@@ -28,7 +28,7 @@ By Scott D'Angelo
 
 # Video
 
-* TBD
+* https://youtu.be/TYF1velPMYQ
 
 # Overview
 
